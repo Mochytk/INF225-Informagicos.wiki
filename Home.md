@@ -1,5 +1,6 @@
 # Wiki Informágicos
 Los elementos trabajados son los siguientes:
+# Sección INF-236
 ## Objetivos y Criterios de Éxito
 * [Objetivos y Criterios de Éxito](Objetivos-y-Criterios-de-Éxito)
 
