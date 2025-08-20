@@ -36,3 +36,5 @@ Medidas para el avance:
 ### Alpha 2
 Estado:
 Medidas para el avance:
+
+## Riesgos
