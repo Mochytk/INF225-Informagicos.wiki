@@ -30,7 +30,7 @@ Estado:
 Lorem ipsum
 
 ## Alphas Prioritarios
-### Alpha 2
+### Alpha 1
 Estado:
 Medidas para el avance:
 ### Alpha 2
