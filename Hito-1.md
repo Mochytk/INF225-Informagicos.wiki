@@ -37,4 +37,9 @@ Medidas para el avance:
 Estado:
 Medidas para el avance:
 
-## Riesgos
+## Riesgos (Todos los que consideremos prudentes, máximo 15, ideal 8 a 10, minimo 5)
+Impacto 
+Riesgo
+Probabilidad de ocurrencia
+Prioridad
+Medidas de Mitigación
