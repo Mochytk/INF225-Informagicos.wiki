@@ -20,5 +20,5 @@ Los elementos trabajados son los siguientes:
 * [Resultados Finales](Resultados-Finales)
 
 # Sección INF-225
-## Autoevaluación basado en SEMAT
-* [Autoevaluación SEMAT](Autoevaluación-SEMAT)
+## Hito 1
+* [Hito 1](Hito-1)
