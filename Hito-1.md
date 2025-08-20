@@ -2,44 +2,59 @@
 
 ### Requisitos
 
-Estado: Coherentes
-Lorem ipsum
+* Estado: Coherentes
+* Los requisitos son claros y el equipo sabe y concuerda en que es lo que va a desarrollar.
+
 ### Stakeholders
 
-Estado: Satisfecho parcialmente
-Lorem ipsum
+* Estado: Reconocidos
+* Los stakeholders no se han hecho presentes durante el desarrollo del proyecto, han establecido sus requisitos mas no se han involucrado.
+
 ### Oportunidad
 
-Estado:
-Lorem ipsum
+* Estado: Valor establecido
+* La oportunidad de ha entendido y la solucion tiene un impacto claro y con valor, el criterio de exito esta claro y el valor del sistema tambien.
+
 ### Sistema de Software
 
-Estado:
-Lorem ipsum
+* Estado: Arquitectura Seleccionada
+* El equipo acordo una arquitectura y las tecnologias fueron seleccionadas, el framework fue seleccionado y se conocen los limites que tendra el sistema.
+
 ### Trabajo
 
-Estado:
-Lorem ipsum
+* Estado: Iniciado
+* El desarrollo empezo, el progreso se monitorea y las tareas se procesan.
+
 ### Forma de Trabajo
 
-Estado:
-Lorem ipsum
+* Estado: Trabajando bien
+* Cada miembro del equipo tiene su rol y responsabilidades claras.
+
 ### Equipo
 
-Estado:
-Lorem ipsum
+* Estado: Ejecutando
+* El equipo sostiene reuniones constantes con respecto al desarrollo del software, adaptandose al cambio y discutiendo los problemas.
 
 ## Alphas Prioritarios
-### Alpha 1
-Estado:
-Medidas para el avance:
-### Alpha 2
-Estado:
-Medidas para el avance:
 
-## Riesgos (Todos los que consideremos prudentes, máximo 15, ideal 8 a 10, minimo 5)
-Impacto 
-Riesgo
-Probabilidad de ocurrencia
-Prioridad
-Medidas de Mitigación
+### Sistema de Software
+* Estado: Arquitectura Seleccionada
+* Medidas para el avance: Revisiones al codgio ya hecho, mejorar la documentacion y dedicarle mas tiempo al desarrollo.
+
+### Trabajo
+Estado: Iniciado
+Medidas para el avance: Mejorar el re-uso (disminuirlo) y optimizar el codigo existente.
+
+## Riesgos
+
+| Eventos                                       | Impacto | Riesgo                                                                                                                                                   | Probabilidad de Ocurrencia | Prioridad | Medidas de Mitigacion |
+|-----------------------------------------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|-----------|-----------------------|
+| Tiempo                                        | Alto    | Que el tiempo no nos alcance para desarrollar un software acorde a los requisitos del cliente                                                            | Baja                       | Alta      | Activo                |
+| Acumulacion de tareas (internas y/o externas) | Medio   | Que a los integrantes del grupo se nos acumulen tareas externas (entiendase certamenes, laboratorios, controles, etc.)                                   | Media                      | Media     | Activo                |
+| Perdida del software                          | Alto    | Que el software se elimine por eventos anomalos y que no se tenga respaldo                                                                               | Baja                       | Alta      | Activo                |
+| Falta de un integrante a una reunion          | Bajo    | Que algun integrante se ausente durante alguna reunion con el tutor                                                                                      | Baja                       | Baja      | Activo                |
+| Problemas personales de algun integrante      | Medio   | Que algun integrante tenga problemas personales (entiendase, depresion, fallecimiento de algun familiar, etc.) que le impidan trabajar durante un tiempo | Media                      | Media     | Activo                |
+| Conflicto entre integrantes                   | Alto    | Que entre integrantes del grupo surja un conflicto que les impida trabajar juntos                                                                        | Baja                       | Alta      | Activo                |
+| Aumento subito de los requisitos              | Alto    | Que los requisitos aumentes de forma irrealista                                                                                                          | Baja                       | Baja      | Activo                |
+|                                               |         |                                                                                                                                                          |                            |           |                       |
+|                                               |         |                                                                                                                                                          |                            |           |                       |
