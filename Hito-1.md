@@ -2,27 +2,27 @@
 
 ### Requisitos
 
-* Estado: Coherentes
+* Estado: Coherentes (Coherent)
 * Los requisitos son claros y el equipo sabe y concuerda en que es lo que va a desarrollar.
 
 ### Stakeholders
 
-* Estado: Reconocidos
+* Estado: Reconocidos (Recognized)
 * Los stakeholders no se han hecho presentes durante el desarrollo del proyecto, han establecido sus requisitos mas no se han involucrado.
 
 ### Oportunidad
 
-* Estado: Valor establecido
+* Estado: Valor establecido (Value Established)
 * La oportunidad de ha entendido y la solucion tiene un impacto claro y con valor, el criterio de exito esta claro y el valor del sistema tambien.
 
 ### Sistema de Software
 
-* Estado: Arquitectura Seleccionada
+* Estado: Arquitectura Seleccionada (Architecture Selected)
 * El equipo acordo una arquitectura y las tecnologias fueron seleccionadas, el framework fue seleccionado y se conocen los limites que tendra el sistema.
 
 ### Trabajo
 
-* Estado: Iniciado
+* Estado: Iniciado (Started)
 * El desarrollo empezo, el progreso se monitorea y las tareas se procesan.
 
 ### Forma de Trabajo
@@ -32,17 +32,17 @@
 
 ### Equipo
 
-* Estado: Ejecutando
+* Estado: Ejecutando (Performing)
 * El equipo sostiene reuniones constantes con respecto al desarrollo del software, adaptandose al cambio y discutiendo los problemas.
 
 ## Alphas Prioritarios
 
 ### Sistema de Software
-* Estado: Arquitectura Seleccionada
-* Medidas para el avance: Revisiones al codgio ya hecho, mejorar la documentacion y dedicarle mas tiempo al desarrollo.
+* Estado: Arquitectura Seleccionada (Architecture Selected)
+* Medidas para el avance: Revisiones al código ya hecho, mejorar la documentacion y dedicarle mas tiempo al desarrollo.
 
 ### Trabajo
-Estado: Iniciado
+Estado: Iniciado (Started)
 Medidas para el avance: Mejorar el re-uso (disminuirlo) y optimizar el codigo existente.
 
 ## Riesgos
