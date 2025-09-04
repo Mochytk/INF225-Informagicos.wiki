@@ -4,6 +4,8 @@ Los elementos trabajados son los siguientes:
 # Sección INF-225
 ## Hito 1
 * [Hito 1](Hito-1)
+## Hito 2
+* [Hito 2](Hito-2)
 
 # Sección INF-236
 ## Objetivos y Criterios de Éxito
