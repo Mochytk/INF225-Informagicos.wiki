@@ -9,4 +9,4 @@ Lorem ipsum
 ## Proceso descrito por el cliente
 Lorem ipsum
 ## Escala Planning Poker HU
-Lorem ipsum
+Vamos a considerar una escala donde 1 punto equivale a 1 hora trabajada.
