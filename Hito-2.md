@@ -9,4 +9,4 @@ Lorem ipsum
 ## Proceso descrito por el cliente
 Lorem ipsum
 ## Escala Planning Poker HU
-Vamos a considerar una escala donde 1 punto equivale a 1 hora trabajada. Con un rango de 1 a 10 puntos.
+Vamos a considerar una escala donde 1 punto equivale a 1 hora trabajada. Con un rango de 1 a 20 puntos.
