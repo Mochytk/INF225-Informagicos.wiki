@@ -23,7 +23,7 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
 ![Copia de Diagrama en blanco](https://github.com/user-attachments/assets/b67111f5-90a9-4101-b7c8-56e5aae0cb33)
 
 ## Modelo de dominio
-<img width="1760" height="1360" alt="Copia de Clase UML (1)" src="https://github.com/user-attachments/assets/89665622-7be0-446e-b1d9-9dc84d86fd2a" />
+![Modelo de Dominio](https://github.com/user-attachments/assets/89665622-7be0-446e-b1d9-9dc84d86fd2a)
 
 ## Proceso descrito por el cliente
 Lorem ipsum
