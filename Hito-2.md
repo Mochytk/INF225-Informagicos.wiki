@@ -17,7 +17,7 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
 ## Actores relevantes
 Lorem ipsum
 ## Diagrama de contexto
-Lorem ipsum
+![Copia de Diagrama en blanco](https://github.com/user-attachments/assets/b67111f5-90a9-4101-b7c8-56e5aae0cb33)
 ## Modelo de dominio
 Lorem ipsum
 ## Proceso descrito por el cliente
