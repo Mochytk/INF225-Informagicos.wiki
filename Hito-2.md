@@ -23,7 +23,8 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
 ![Copia de Diagrama en blanco](https://github.com/user-attachments/assets/b67111f5-90a9-4101-b7c8-56e5aae0cb33)
 
 ## Modelo de dominio
-Lorem ipsum
+<img width="1531" height="1028" alt="Copia de Clase UML" src="https://github.com/user-attachments/assets/e0198166-c169-4e50-8450-3172c705a7ad" />
+
 ## Proceso descrito por el cliente
 Lorem ipsum
 ## Escala Planning Poker HU
