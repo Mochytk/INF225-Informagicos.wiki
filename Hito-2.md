@@ -27,6 +27,7 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
 
 ## Proceso descrito por el cliente (actualizado con nuevos requerimientos)
 El proyecto consiste en el desarrollo de una plataforma web y móvil para la realización de ensayos online de la Prueba de Acceso a la Educación Superior (PAES), orientada a los estudiantes de la red de colegios SIP. El objetivo principal es proporcionar una herramienta robusta y accesible que permita a los alumnos prepararse de manera efectiva para la prueba, al mismo tiempo que otorga a los docentes herramientas de seguimiento y análisis del rendimiento.
+
 La plataforma contempla las siguientes funcionalidades base:
 - Diseño responsivo, adaptable a dispositivos móviles y navegadores de escritorio.
 - Gestión de contenido: banco de preguntas por asignatura y creación de ensayos.
@@ -36,6 +37,7 @@ La plataforma contempla las siguientes funcionalidades base:
 - APIs de extracción de datos para integración con el data warehouse institucional.
 - Autenticación mediante Google, permitiendo identificar a cada usuario y su rol.
 - Gestión de ensayos: los docentes pueden asignar ensayos a cursos y los alumnos rendirlos desde la plataforma.
+
 Nuevos requerimientos solicitados por el cliente:
 - Carga de datos históricos: integración con datos abiertos del Mineduc y con resultados pasados de ensayos internos de la institución.
 - Autoevaluación con preguntas “libres”: opción de marcar preguntas del banco como libres, para que los alumnos puedan practicar de forma personalizada según contenidos específicos.
