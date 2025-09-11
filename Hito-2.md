@@ -4,7 +4,7 @@ El objetivo principal de nuestro proyecto es desarrollar una plataforma web y m�
 * 1. Diseñar un sistema de gestión de contenido que permita a los docentes crear y administrar ensayos y preguntas.
 * 2. Facilitar el seguimiento del progreso de los estudiantes, mediante herramientas que ayuden a los docentes a visualizar resultados individuales y grupales, con indicadores claros de rendimiento.
 * 3. Integrar la plataforma con los sistemas institucionales existentes, como Google Workspace, Google Classroom y otras APIs utilizadas por la red, para permitir una gestión eficiente de usuarios, autenticación y análisis de datos.
-* 4. Ofrecer distintos perfiles de usuario (alumno, docente y visualizador de reportes), con accesos personalizados que respondan a las necesidades y responsabilidades de cada rol.
+* 4. Ofrecer distintos perfiles de usuario (alumno y docente), con accesos personalizados que respondan a las necesidades y responsabilidades de cada rol.
 * 5. Incorporar y analizar datos históricos provenientes de fuentes oficiales (como la plataforma de datos abiertos del Mineduc) y de ensayos anteriores, para enriquecer la evaluación del desempeño de los estudiantes.
 
 ### Criterios de Éxito
