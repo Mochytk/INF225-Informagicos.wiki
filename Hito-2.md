@@ -27,5 +27,37 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
 
 ## Proceso descrito por el cliente
 Lorem ipsum
-## Escala Planning Poker HU
-Vamos a considerar una escala donde 1 punto equivale a 1 hora trabajada. Con un rango de 1 a 20 puntos.
+
+## Planing Poker
+A la hora de seleccionar los Story Points para las historias de usuario, se ha decidido ocupar el siguiente formato para que cada miembro del grupo pueda decidir por discreción propia:
+
+![Story-point-estimation-cheat-sheet-600x399](https://blog.ones.com/hs-fs/hubfs/Story%20Points%20table.png?width=1185&height=666&name=Story%20Points%20table.png)
+
+Se discutió en grupo las razones de cada uno de darle cada puntaje a cada HU involucrada, para así llegar a un consenso final sobre el puntaje a asignar.
+
+## Story Points
+A continuación, se expondrán las Story points finales asignadas con sus respectivas explicaciones.
+### HU 001: Profesor 1
+#### Consenso: 8 puntos
+
+La necesidad de crear una base de datos que sea facilmente manipulable para un cliente con el cual no se tiene comunicación constante y muy posiblemente no directa junto al grupo que no posee experiencia en desarrollo de bases de datos a un nivel profesional es una de las razones por las que se terminó asignando este puntaje. Sumado a esto, el grupo además tiene que aprender a manejar la base de datos abierta proveida por el Mineduc.
+
+### HU 002: Alumno 1
+#### Consenso: 5 puntos
+
+Si bien en la práctica esta HU no suena algo dificil de implementar, si que hay que asegurarse de adaptar la HU dentro de la arquitectura del software que se está desarrollando, por lo que además habria que hacer mayores esfuerzos a la hora de crear la estructura de la base de datos y la forma en la que el proyecto interactua con ella. 
+
+### HU 003: Profesor 2
+#### Consenso: 5 puntos
+
+La necesidad de hacer nuevas consultas a la base de datos es considerada una tarea relativamente sencilla con un sistema lo suficientemente bien diseñado. El problema principal viene de la carencia de conocimiento a la hora de mostrar gráficas junto con las tecnologias de desarrollo web, ya que si bien ya se tiene un poco de experiencia previa haciendo uso de librerias como matplot, es necesario hacerlo mediante HTML/Javascript/CSS para poder lograr el mismo resultado en este contexto.
+
+### HU 004: Profesor 3
+#### Consenso: 13 puntos
+
+La necesidad de utilizar una API creada por una de las empresas más grandes del mundo orientada a proyectos de una escala lo suficientemente densa ya es una idea lo suficientemente intimidante dentro del grupo, la cantidad de información contenida dentro de su documentación puede ser un gran obstáculo a la hora de aprender a usar esta tecnologia.
+
+### HU 005: Alumno 2
+#### Consenso: 3 puntos
+
+Se ha considerado que la implementación de esta HU es una tarea bastante sencilla, de manera lógica ya se tiene conocimiento el como desarrollarlo, pero la falta de experiencia en desarrollo web todavía puede suponer un obstáculo a considerar.
