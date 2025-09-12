@@ -22,8 +22,6 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
   * Los datos históricos del Mineduc y de ensayos anteriores deben cargarse e integrarse correctamente al sistema.
   * Los reportes deben poder generar gráficos y análisis que combinen tanto los resultados actuales como los datos históricos, aportando valor agregado al proceso de preparación de los estudiantes.
 
----
-
 ## Actores relevantes
 - Estudiante: Debe poder recibir y realizar ensayos a través de la página. Además, debe poder ver sus resultados al finalizar un ensayo, obteniendo así una retroalimentación para futuros ensayos.
 - Docente: Puede crear ensayos y/o agregar preguntas, además de poder ver los resultados de sus estudiantes.
