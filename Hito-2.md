@@ -24,9 +24,6 @@ Para verificar que los objetivos han sido alcanzados, se establecerán los sigui
 
 ---
 
-¿Quieres que te prepare también una breve justificación de por qué se añadieron estos objetivos/criterios (como pide el Hito 2), para que quede listo para tu entrega?
-
-
 ## Actores relevantes
 - Estudiante: Debe poder recibir y realizar ensayos a través de la página. Además, debe poder ver sus resultados al finalizar un ensayo, obteniendo así una retroalimentación para futuros ensayos.
 - Docente: Puede crear ensayos y/o agregar preguntas, además de poder ver los resultados de sus estudiantes.
