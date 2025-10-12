@@ -39,52 +39,25 @@ Las pruebas fueron realizadas con la librería Unittest mediante el archivo `app
 ### Resultados:
 Adjunto el output del archivo .py:
 ```
-Iniciando pruebas para el API de Ensayos.
-test_1_crear_ensayo_exitoso (__main__.TestEnsayoAPI.test_1_crear_ensayo_exitoso)
-Prueba 3: Verifica la creación exitosa de un ensayo con datos válidos. ... Ejecutando: test_1_crear_ensayo_exitoso
-FAIL
-test_2_crear_ensayo_invalido (__main__.TestEnsayoAPI.test_2_crear_ensayo_invalido)
-Prueba 4: Verifica que la API rechace la creación de un ensayo con datos inválidos. ... Ejecutando: test_2_crear_ensayo_invalido
-FAIL
-test_3_listar_ensayos_con_contenido (__main__.TestEnsayoAPI.test_3_listar_ensayos_con_contenido)
-Prueba 1: Verifica que se pueda obtener una lista de ensayos. ... Ejecutando: test_3_listar_ensayos_con_contenido
-FAIL
-test_4_recuperar_ensayo_existente (__main__.TestEnsayoAPI.test_4_recuperar_ensayo_existente)
-Prueba adicional: Verifica que se pueda recuperar un ensayo específico por su ID. ... Ejecutando: test_4_recuperar_ensayo_existente
-skipped 'No se pudo ejecutar porque no se creó un ensayo previamente.'
-Finalizando pruebas para el API de Ensayos.
+--- Iniciando Pruebas: Historial de Ensayos Completados ---
+▶️ Ejecutando: test_ensayos_completados_usuario_autenticado
+✅ Resultado: ¡Correcto!
+.▶️ Ejecutando: test_ensayos_completados_usuario_no_autenticado
+✅ Resultado: ¡Correcto!
+.--- Finalizando Pruebas: Historial de Ensayos Completados ---
 
-======================================================================
-FAIL: test_1_crear_ensayo_exitoso (__main__.TestEnsayoAPI.test_1_crear_ensayo_exitoso)
-Prueba 3: Verifica la creación exitosa de un ensayo con datos válidos.
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/jose/Documentos/GitHub/INF225-Informagicos/app/paes/ensayos/tests.py", line 48, in test_1_crear_ensayo_exitoso
-    self.assertEqual(response.status_code, 201)
-AssertionError: 404 != 201
-
-======================================================================
-FAIL: test_2_crear_ensayo_invalido (__main__.TestEnsayoAPI.test_2_crear_ensayo_invalido)
-Prueba 4: Verifica que la API rechace la creación de un ensayo con datos inválidos.
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/jose/Documentos/GitHub/INF225-Informagicos/app/paes/ensayos/tests.py", line 62, in test_2_crear_ensayo_invalido
-    self.assertEqual(response.status_code, 400)
-AssertionError: 404 != 400
-
-======================================================================
-FAIL: test_3_listar_ensayos_con_contenido (__main__.TestEnsayoAPI.test_3_listar_ensayos_con_contenido)
-Prueba 1: Verifica que se pueda obtener una lista de ensayos.
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/jose/Documentos/GitHub/INF225-Informagicos/app/paes/ensayos/tests.py", line 71, in test_3_listar_ensayos_con_contenido
-    self.assertEqual(response.status_code, 200)
-AssertionError: 404 != 200
+--- Iniciando Pruebas: Envío de Ensayos ---
+▶️ Ejecutando: test_submit_ensayo_exitoso
+✅ Resultado: ¡Correcto!
+.▶️ Ejecutando: test_submit_ensayo_payload_invalido
+✅ Resultado: ¡Correcto!
+.--- Finalizando Pruebas: Envío de Ensayos ---
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.011s
+Ran 4 tests in 1.126s
 
-FAILED (failures=3, skipped=1)
+OK
+Destroying test database for alias 'default'...
 
 ```
 
