@@ -28,13 +28,15 @@
 ## Test Cases
 
 Las pruebas fueron realizadas con la librería Unittest mediante el archivo `app/paes/ensayos/tests.py`.
-### Endpoint 1: Listado de Ensayos
-- Prueba 1: Obtener listado de ensayos existentes (Camino feliz)
-- Prueba 2: Obtener listado de ensayos cuando no existen (Valor frontera)
+### Endpoint 1: Envío de Ensayos
+Este endpoint se utiliza para que un alumno envíe sus respuestas de un ensayo.
+- Prueba 1: Enviar un ensayo con respuestas válidas (Camino feliz)
+- Prueba 2: Intentar enviar un ensayo con datos inválidos (Caso de error)
 
-### Endpoint 2: Creación de Ensayos
-- Prueba 3: Crear un ensayo con datos válidos (Camino feliz)
-- Prueba 4: Intentar crear un ensayo con datos inválidos (Caso de error)
+### Endpoint 2: Historial de Ensayos Completados
+Este endpoint permite a un alumno ver los ensayos que ya ha rendido.
+- Prueba 3: Obtener historial de ensayos de un usuario autenticado (Camino feliz)
+- Prueba 4: Intentar obtener el historial sin estar autenticado (Caso de error)
 
 ### Resultados:
 Adjunto el output del archivo .py:
