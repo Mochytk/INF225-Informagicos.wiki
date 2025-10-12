@@ -1,4 +1,29 @@
 ## Descomposición de tareas de HU implementada
+### Tareas de Preparación
+	-Crear rama git: feature/alumno-revision y hacer commit del estado actual.
+	-Realizar backup de base de datos.
+
+### Tareas de Modelado y persistencia
+	-Añadir a ‘Pregunta’: ‘explicación_texto’ y ‘explicacion_url’ para mostrar explicaciones rápidas sin crear modelos nuevos.
+	-Verificar migraciones.
+
+### Tareas de Backend (endpoints)
+	-Implementar endpoint para listar ensayos completados por el alumno (para poder devolver los ensayos con sus resultados que el alumno ya completó).
+	-Implementar endpoint de revisión donde muestre las preguntas con su la opción elegida, la correcta, y sus respectivas explicaciones.
+	-Implementar endpoint para que el docente pueda escribir o editar explicaciones.
+	-Asegurar permisos de que el alumno solo pueda ver sus resultados y que el docente solo pueda escribir explicaciones.
+
+### Tareas de Frontend (navegación en la interfaz de usuario)
+
+	-Agregar lista de ensayos completados por el alumno dentro de la página de ‘Revisión de ensayo’.
+	-Al seleccionar cada lista, dirigir a una página de revisión con un render de lista de preguntas con enunciado, respuesta marcada, indicador de si es correcto o no y botón de explicación que despliegue texto o url de video.
+	-Tener un filtro para el alumno que muestre: Todas las preguntas; Solo las correctas; Solo las incorrectas.
+	-Tener una interfaz para que el docente edite la explicación.
+
+### Tareas de Admin
+	-Hacer visible la edición desde el Admin (si no se puede hacer desde la página del docente)
+	-Probar el flujo completo: docente añade explicación (Desde el Admin o la página) → alumno hace ensayo → alumno entra a revisión y ve explicación
+	-Documentar los endpoints nuevos, cómo revisar los ensayos como alumno y cómo editar explicaciones como Admin o Docente desde página.
 
 ## Test Cases
 
