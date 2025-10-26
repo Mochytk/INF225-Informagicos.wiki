@@ -77,9 +77,9 @@ Casi todos los casos de prueba fallan y uno es omitido. Sin embargo, esto no es 
 ## Registro del trabajo realizado
 A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
 
-Tarea | Participantes | Tiempo Empleado | Fecha Inicio | Fecha Termino
+Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termino
 -- | -- | -- | -- | --
-Elección de HU prioritaria |  |  |  | 
-Desarrollo de HU |  |  |  | 
-Elección de  Endpoints y Casos de prueba |  |  |  | 
-Desarrollo de código Unittest y realización correcta de pruebas |  |  |  | 
+Elección de HU prioritaria | Todos |  |  | 
+Desarrollo de HU | Rodrigo y José |  |  | 
+Elección de  Endpoints y Casos de prueba | Todos |  |  | 
+Desarrollo de código Unittest y realización correcta de pruebas | Sergio y Martín |  |  | 
