@@ -73,3 +73,13 @@ Destroying test database for alias 'default'...
 
 ### Conclusión:
 Casi todos los casos de prueba fallan y uno es omitido. Sin embargo, esto no es malo, ya que nos permite determinar elementos de la página que falten corregir.
+
+## Registro del trabajo realizado
+A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
+
+Tarea | Participantes | Tiempo Empleado | Fecha Inicio | Fecha Termino
+-- | -- | -- | -- | --
+Elección de HU prioritaria |  |  |  | 
+Desarrollo de HU |  |  |  | 
+Elección de  Endpoints y Casos de prueba |  |  |  | 
+Desarrollo de código Unittest y realización correcta de pruebas |  |  |  | 
