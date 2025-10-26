@@ -37,6 +37,14 @@ Este endpoint se utiliza para que un alumno envíe sus respuestas de un ensayo.
 Este endpoint permite a un alumno ver los ensayos que ya ha rendido.
 - Prueba 3: Obtener historial de ensayos de un usuario autenticado (Camino feliz)
 - Prueba 4: Intentar obtener el historial sin estar autenticado (Caso de error)
+### Detalles
+
+Caso de Prueba | Inputs | Contexto de Ejecución | Salida Esperada
+-- | -- | -- | --
+Prueba 1: Envío Exitoso | Un POST a la URL con un payload JSON válido.  Ej: [{"pregunta_id": 1, "opcion_id": 2}] | • El usuario está autenticado como "alumno". • El ensayo (<id>) existe en la BBDD. | • Código de estado 201 CREATED. • Una respuesta JSON con el resultado_id y el puntaje.
+Prueba 2: Envío Inválido | Un POST a la URL con un payload JSON inválido.  Ej: {"respuestas": "texto"} | • El usuario está autenticado como "alumno". | • Código de estado de error 400 BAD REQUEST.
+Prueba 3: Historial Autenticado | Un GET a la URL (sin datos de entrada). | • El usuario está autenticado como "alumno". • La BBDD tiene ensayos completados para ese alumno. | • Código de estado 200 OK. • Una respuesta JSON con la lista de ensayos rendidos.
+Prueba 4: Historial No Autenticado | Un GET a la URL (sin datos de entrada). | • El usuario NO está autenticado (cliente anónimo). | • Código de estado de error 401 UNAUTHORIZED.
 
 ### Resultados:
 Adjunto el output del archivo .py:
