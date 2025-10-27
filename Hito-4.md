@@ -18,7 +18,7 @@ Identificación de Trade-offs:
 Identificación de Riesgos:
  * Al no estar conectados a la API de google, la información de los usuarios no se actualiza remotamente, lo que nos afecta en la disponibilidad para nuevos usuarios
 
-## Evaluación de HU'S:
+## Evaluación de HU'S: (WIP)
 
 ### ¿Qué está implementado?
  * HU005: Alumno 2 (Revisión alumno): Fue implementado el endpoint 'ensayos/<id>/results/<resultado_id>/review' que devuelve las preguntas, la respuesta del alumno, si fue correcta o no, y campos de explicación. En el Frontend, corresponde a la página 'RevisionEnsayo.vue' el cual tiene filtro de preguntas correctas/incorrectas/todas, un botón de 'Ver explicación'.
