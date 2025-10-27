@@ -20,6 +20,27 @@ Identificación de Riesgos:
 
 ## Evaluación de HU'S:
 
+### ¿Qué está implementado?
+ * HU005: Alumno 2 (Revisión alumno): Fue implementado el endpoint 'ensayos/<id>/results/<resultado_id>/review' que devuelve las preguntas, la respuesta del alumno, si fue correcta o no, y campos de explicación. En el Frontend, corresponde a la página 'RevisionEnsayo.vue' el cual tiene filtro de preguntas correctas/incorrectas/todas, un botón de 'Ver explicación'.
+ * Criterio 1 (Alumno puede ver lista, filtrar incorrectas, ver explicaciones): IMPLEMENTADO.
+ * Criterio 2 (Docente edita explicaciones desde la app): NO IMPLEMENTADO / DESestimado en este hito, ya que es editable desde Django Admin, su implementación en la interfaz de docente queda para un próximo hito.
+
+
+ * HU001: Docente 2: Fue implementado el endpoint 'results_summary' que muestra gráficos por tipo, por pregunta y por etiqueta. En el Frontend se puede visualizar en 'EnsayosResultados.vue' que muestra los gráficos (finalmente sólo 'tortas' por etiqueta), listado de preguntas con % correctas, y al hacer click obtiene 'question_breakdown' para ver desglose por opción.
+ * Criterio 1 (gráficos por tipo/etiquetas): IMPLEMENTADO (donuts por etiqueta)
+ * Criterio 2 (desglose por pregunta on-click): IMPLEMENTADO (endpoint question_breakdown + view que muestra opciones y %).
+
+### Pruebas hechas (4 tests unitarios en 'ensayo/tests.py'):
+ * test_submit_ensayo_exitoso
+ * test_submit_ensayo_payload_invalido
+ * test_ensayos_completados_usuario_autenticado
+ * test_ensayos_completados_usuario_no_autenticado
+
+
+
+  
+ 
 
 
 ## Actualización de artefactos y código:
+
