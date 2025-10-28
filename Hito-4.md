@@ -1,8 +1,8 @@
 ## Concerns, atributos de calidad y decisiones de arquitectura ¿Qué no puede fallar?:
 
- * No puede caerse la página, siempre arriba (Availability)
- * La pagina tiene que ser usable (No puede ir a tirones, optimizada) (Rendimiento)
- * Si queremos añadir algo, no tiene que generar conflicto (Modificabilidad)
+ * No puede caerse la página, siempre arriba (Disponibilidad/Availability)
+ * La página tiene que ser usable (No puede ir a tirones, debe estar optimizada) (Rendimiento/Performance)
+ * Si queremos añadir algo, no tiene que generar conflicto (Modificabilidad/Modifiability)
 
 
 ## Diseño y requisitos derivados de los concerns:
@@ -21,9 +21,9 @@ Identificación de Riesgos:
 ## Evaluación de HU'S: (WIP)
 
 ### ¿Qué está implementado?
- * HU005: Alumno 2 (Revisión alumno): Fue implementado el endpoint 'ensayos/<id>/results/<resultado_id>/review' que devuelve las preguntas, la respuesta del alumno, si fue correcta o no, y campos de explicación. En el Frontend, corresponde a la página 'RevisionEnsayo.vue' el cual tiene filtro de preguntas correctas/incorrectas/todas, un botón de 'Ver explicación'.
- * Criterio 1 (Alumno puede ver lista, filtrar incorrectas, ver explicaciones): IMPLEMENTADO.
- * Criterio 2 (Docente edita explicaciones desde la app): NO IMPLEMENTADO / DESestimado en este hito, ya que es editable desde Django Admin, su implementación en la interfaz de docente queda para un próximo hito.
+ * HU005: Alumno 2 (Revisión alumno): IMPLEMENTADO. Fue implementado el endpoint 'ensayos/<id>/results/<resultado_id>/review' que devuelve las preguntas, la respuesta del alumno, si fue correcta o no, y campos de explicación. En el Frontend, corresponde a la página 'RevisionEnsayo.vue' el cual tiene filtro de preguntas correctas/incorrectas/todas, un botón de 'Ver explicación'.
+ * Criterio 1 (Alumno puede ver lista, filtrar incorrectas, ver explicaciones): IMPLEMENTADO. Los alumnos pueden revisar sus ensayos realizados y revisar las preguntas correctas e incorrectas.
+ * Criterio 2 (Docente edita explicaciones desde la app): NO IMPLEMENTADO / Desestimado en este hito, ya que es editable desde Django Admin, su implementación en la interfaz de docente queda para un próximo hito.
 
 
  * HU001: Docente 2: Fue implementado el endpoint 'results_summary' que muestra gráficos por tipo, por pregunta y por etiqueta. En el Frontend se puede visualizar en 'EnsayosResultados.vue' que muestra los gráficos (finalmente sólo 'tortas' por etiqueta), listado de preguntas con % correctas, y al hacer click obtiene 'question_breakdown' para ver desglose por opción.
