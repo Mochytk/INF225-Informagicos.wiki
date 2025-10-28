@@ -72,7 +72,7 @@ Destroying test database for alias 'default'...
 ```
 
 ### Conclusión:
-Casi todos los casos de prueba fallan y uno es omitido. Sin embargo, esto no es malo, ya que nos permite determinar elementos de la página que falten corregir.
+Los resultados demuestran que las 4 pruebas unitarias pasaron exitosamente validando que las funcionalidades críticas son estables. Se confirmó que el envío de ensayos y la consulta de historial operan como se espera. Finalmente las pruebas de error verifican que la API es robusta y segura contra accesos no autorizados.
 
 ## Registro del trabajo realizado
 A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
