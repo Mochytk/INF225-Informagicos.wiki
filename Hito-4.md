@@ -36,10 +36,8 @@ Identificación de Riesgos:
  * test_ensayos_completados_usuario_autenticado
  * test_ensayos_completados_usuario_no_autenticado
 
-
-
-  
- 
+### Reiteraciones de HU's
+Para la HU005 se omitió temporalmente que el docente pueda editar explicaciones desde su interfaz en la página, funcionalidad que fue agregada en este hito para cumplir con el segundo criterio de aceptación. Para ambos hitos, y para la página en general, se mejoró el aspecto visual del sitio para tener una consistencia a nivel de CSS. Para la HU001 quedó pendiente la documentación, que también fue agregada en la issue correspondiente de este repositorio.
 
 
 ## Actualización de artefactos y código:
