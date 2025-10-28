@@ -80,6 +80,6 @@ A continuación se registra una tabla con todo lo trabajado en este hito con la 
 Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termino
 -- | -- | -- | -- | --
 Elección de HU prioritaria | Todos | 1 hr | 24/09 | 24/09
-Desarrollo de HU | Rodrigo y José |  | 01/09 | 05/10
+Desarrollo de HU | Rodrigo y José | 8.5 hrs | 01/09 | 05/10
 Elección de  Endpoints y Casos de prueba | Todos | 2 hrs | 24/09 | 24/09
 Desarrollo de código Unittest y realización correcta de pruebas | Sergio y Martín | 7 hrs | 05/10 | 12/10
