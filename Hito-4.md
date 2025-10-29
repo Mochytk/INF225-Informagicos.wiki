@@ -41,7 +41,7 @@ Para la HU005 se omitió temporalmente que el docente pueda editar explicaciones
 
 
 ## Actualización de artefactos y código:
-Basado en la "Evaluación de HUs" y la "Evaluación de arquitectura" previos, se realizaron las siguientes modificaciones en el código y los artefactos existentes.
+Basado en la "Evaluación de HUs" y los "Concerns" previos, se realizaron las siguientes modificaciones en el código y los artefactos existentes.
 1. Implementación criterio 2 de HU5: Se desarrollo la funcionalidad que permite al docente editar las explicaciones de las preguntas directamente desde su interfaz en la aplicación web (anteriormente solo era posible desde el administrador de Django). 
 	- Rationale: La evaluación de la HU005 demostró que la funcionalidad estaba incompleta. Esta modificación era prioritaria para satisfacer el 100% de los criterios de aceptación definidos para la HU5 e impactar positivamente en el concern de Rendimiento, ya que elimina la fricción de tener que cambiar a una herramienta externa para una tarea simple.
 
