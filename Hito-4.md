@@ -41,4 +41,14 @@ Para la HU005 se omitió temporalmente que el docente pueda editar explicaciones
 
 
 ## Actualización de artefactos y código:
-Sección en desarrollo
+Basado en la "Evaluación de HUs" y la "Evaluación de arquitectura" previos, se realizaron las siguientes modificaciones en el código y los artefactos existentes.
+1. Implementación criterio 2 de HU5: Se desarrollo la funcionalidad que permite al docente editar las explicaciones de las preguntas directamente desde su interfaz en la aplicación web (anteriormente solo era posible desde el administrador de Django). 
+	- Rationale: La evaluación de la HU005 demostró que la funcionalidad estaba incompleta. Esta modificación era prioritaria para satisfacer el 100% de los criterios de aceptación definidos para la HU5 e impactar positivamente en el concern de Rendimiento, ya que elimina la fricción de tener que cambiar a una herramienta externa para una tarea simple.
+
+2. Unificación de estilos CSS: Se mejoro y unifico el aspecto visual del sitio para asegurar una consistencia visual en todas las vistas, tanto en las HUs antiguas como en las nuevas.
+	- Rationale: Aunque en la sección de Trade-off se menciono que se priorizo el rendimiento sobre la estética, la evaluación previamente hecha evidencio que la falta de consistencia visual afectaba la usabilidad, por lo que se aplicaron mejoras estéticas ligeras que no comprometen el concern de Rendimiento pero mejora la percepción de calidad y facilidad de uso.
+
+3. Documentación de HU1: Se completo la documentación faltante para la HU1 en la Issues correspondiente.
+	- Rationale: La "Evaluación de HUs" identifico que esta documentación estaba pendiente. Esta es una acción para mitigar riesgos asociados al concern de Modificalidad, ya que sin una documentación clara de los endpoints `results_summary` y `question_breakdown`, cualquier intento futuro de añadir o modificar algo generaría conflicto y requeriría mayor esfuerzo.
+
+Todo el trabajo realizado para estas modificaciones fue registrado en los Issues correspondientes.
