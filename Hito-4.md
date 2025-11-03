@@ -52,3 +52,13 @@ Basado en la "Evaluación de HUs" y los "Concerns" previos, se realizaron las si
 	- Rationale: La "Evaluación de HUs" identifico que esta documentación estaba pendiente. Esta es una acción para mitigar riesgos asociados al concern de Modificalidad, ya que sin una documentación clara de los endpoints `results_summary` y `question_breakdown`, cualquier intento futuro de añadir o modificar algo generaría conflicto y requeriría mayor esfuerzo.
 
 Todo el trabajo realizado para estas modificaciones fue registrado en los Issues correspondientes.
+
+## Registro del trabajo realizado
+A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
+
+Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termino
+-- | -- | -- | -- | --
+Preparación (análisis, planificación, entorno) | Todos | 0.5 hr | 17/10 | 17/10
+Backend (endpoints, pruebas de datos) | Rodrigo y José | 5 hrs | 21/10 | 25/10
+Frontend (componentes, gráficos, estilo) | Sergio y Martín | 1.5 hrs | 27/10 | 28/10
+Pruebas y ajustes visuales | Sergio y Martín | 1.5 hrs | 29/10 | 30/10
