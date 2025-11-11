@@ -7,13 +7,51 @@
 
 ![Quality Issues EnsayosResultados.vue](https://github.com/user-attachments/assets/3f2d84a6-f24f-41f5-8c87-49247daa1195)
 
-### Issues escogidos
+### Issues escogidos (WIP)
 
-## Mejoramiento de la HU
+X
 
-## Pruebas de carga con Apache JMeter
+## Mejoramiento de la HU (WIP)
 
-## Re-estimación de la HU
+X
+
+## Pruebas de carga con Apache JMeter (WIP)
+
+X
+
+## Re-estimación de la HU (WIP)
+
+### Planning Poker
+A la hora de seleccionar los Story Points para las historias de usuario, se ha decidido, como grupo, mantener la escala:
+
+![Story-point-estimation-cheat-sheet-600x399](https://blog.ones.com/hs-fs/hubfs/Story%20Points%20table.png?width=1185&height=666&name=Story%20Points%20table.png)
+
+Se discutió en grupo las razones de cada uno de mantener o cambiar el puntaje a cada HU involucrada, así se llegó a un consenso final sobre el puntaje a asignar.
+
+#### HU 001: Profesor 1
+##### Consenso: X puntos
+
+X
+
+#### HU 002: Alumno 1
+##### Consenso: X puntos
+
+X
+
+#### HU 003: Profesor 2
+##### Consenso: X puntos
+
+X
+
+#### HU 004: Profesor 3
+##### Consenso: X puntos
+
+X
+
+#### HU 005: Alumno 2
+##### Consenso: X puntos
+
+X
 
 ## Registro del trabajo realizado (WIP)
 A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
