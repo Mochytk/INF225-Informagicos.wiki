@@ -19,7 +19,7 @@ X
 
 X
 
-## Re-estimación de la HU (WIP)
+## Re-estimación de la HU
 
 ### Planning Poker
 A la hora de seleccionar los Story Points para las historias de usuario, se ha decidido, como grupo, mantener la escala:
