@@ -7,10 +7,8 @@
 
 ![Quality Issues EnsayosResultados.vue](https://github.com/user-attachments/assets/3f2d84a6-f24f-41f5-8c87-49247daa1195)
 
+### Issues escogidos
 
-
-
-### 
 ## Mejoramiento de la HU
 
 ## Pruebas de carga con Apache JMeter
