@@ -58,8 +58,8 @@ A continuación se registra una tabla con todo lo trabajado en este hito con la 
 
 Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termino
 -- | -- | -- | -- | --
-Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
-Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
-Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
-Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
+Análisis de calidad mediante Sonarqube | Todos | 2 hrs | 10/11 | 10/11
+Mejoramiento de la HU | Rodrigo y Sergio | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
+Re-estimación de las HU | Todos | 1 hrs | 11/11 | 11/11
+Pruebas de carga APache JMeter | José y Martín | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
 
