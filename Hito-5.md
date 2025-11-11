@@ -15,4 +15,13 @@
 
 ## Re-estimación de la HU
 
-## Estimación del trabajo
+## Registro del trabajo realizado (WIP)
+A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
+
+Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termino
+-- | -- | -- | -- | --
+Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
+Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
+Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
+Lorem Ipsum | Lorem Ipsum | Lorem Ipsum hrs | Lorem Ipsum | Lorem Ipsum
+
