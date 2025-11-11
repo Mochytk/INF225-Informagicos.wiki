@@ -51,7 +51,7 @@ Nuevos requerimientos solicitados por el cliente:
 - Evaluación de resultados mejorada: generación de gráficos por etiquetas de preguntas, porcentajes de respuestas correctas y análisis con base en datos históricos.
 -Integración con Google Classroom: sincronización de listas de alumnos y posibilidad de asignar ensayos directamente a cursos de Classroom.
 
-## Planing Poker
+## Planning Poker
 A la hora de seleccionar los Story Points para las historias de usuario, se ha decidido ocupar el siguiente formato para que cada miembro del grupo pueda decidir por discreción propia:
 
 ![Story-point-estimation-cheat-sheet-600x399](https://blog.ones.com/hs-fs/hubfs/Story%20Points%20table.png?width=1185&height=666&name=Story%20Points%20table.png)
