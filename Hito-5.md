@@ -29,29 +29,29 @@ A la hora de seleccionar los Story Points para las historias de usuario, se ha d
 Se discutió en grupo las razones de cada uno de mantener o cambiar el puntaje a cada HU involucrada, así se llegó a un consenso final sobre el puntaje a asignar.
 
 #### HU 001: Profesor 1
-##### Consenso: X puntos
+##### Consenso: 8 puntos
 
-X
+Consideramos que la dificultad de esta tarea se ha mantenido aún con la pericia adquirida durante el semestre, el hecho de necesitar crear una base de datos que sea fácilmente manipulable para un cliente con el cual no se tiene comunicación constante, además de que la base de datos es increíblemente complicada, el principal criterio para mantener este puntaje son las dependencias y el conocimiento previo de la tarea.
 
 #### HU 002: Alumno 1
-##### Consenso: X puntos
+##### Consenso: 3 puntos
 
-X
+Consideramos que el puntaje de esta HU debe disminuir debido, principalmente al criterio de las dependencias y del esfuerzo en tiempo, además que contábamos con más conocimiento que "Almost nothing".
 
 #### HU 003: Profesor 2
-##### Consenso: X puntos
+##### Consenso: 8 puntos
 
-X
+Consideramos que el puntaje de esta HU debe aumentar, debido al poco conocimiento que teníamos la mayoría al inicio, pocos habíamos tenido experiencia generando gráficos, además que el problema principal es conectar todo para que los gráficos sirvan a su función tanto estética como, valga la redundancia, funcional (Que sean representativos y a su vez que estén distribuidos de una forma fácil de interpretar, que no esté uno en una esquina y otro en otra).
 
 #### HU 004: Profesor 3
-##### Consenso: X puntos
+##### Consenso: 13 puntos
 
-X
+La dificultad de esta HU no cambió debido al criterio de conocimiento previo, como grupo ninguno tiene ni una percepción de cómo conectar Google Classroom con nuestra plataforma, además de tomar bastante tiempo, sobre todo en la investigación de cómo funciona y la cantidad de dependencias que podría llegar a tener, cantidad que también es desconocida para nosotros.
 
 #### HU 005: Alumno 2
-##### Consenso: X puntos
+##### Consenso: 3 puntos
 
-X
+La dificultad de esta HU se mantiene debido a que, como ya se implementó, conocemos el tiempo que tomo y con eso podemos establecer un criterio preciso de esfuerzo requerido, que fueron alrededor de 18 horas, lo que hace que no entre en la categoría de los 2 puntos, sino que se vea obligada a subir a los 3 y mantenerse ahí, ya que aún nos quedaban alrededor de 30 horas de tiempo para dedicarle, y aún así se mantenía en la escala de 3, además de que teníamos conocimiento previo de cómo empezar a desarrollar la HU y no tenía tantas dependencias.
 
 ## Registro del trabajo realizado (WIP)
 A continuación se registra una tabla con todo lo trabajado en este hito con la información de quien participo y cuanto tiempo se empleó.
