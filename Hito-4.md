@@ -1,7 +1,7 @@
 ## Concerns, atributos de calidad y decisiones de arquitectura 
 ### ¿Qué no puede fallar?
 
- * Quiero que la página esté disponible el 99% del tiempo (Disponibilidad/Availability)
+ * Queremos que la página esté disponible el 99% del tiempo (Disponibilidad/Availability)
  * La página tiene que ser usable (No puede ir a tirones, debe estar optimizada) (Rendimiento/Performance)
  * Si queremos añadir algo, no puede generar conflicto (Modificabilidad/Modifiability)
 
