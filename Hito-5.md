@@ -17,7 +17,21 @@ X
 
 ## Pruebas de carga con Apache JMeter (WIP)
 
-X
+### Pruebas
+* Envío masivo de ensayos.
+  * Objetivo: Saturar la función de envío de ensayos bombardeando a la plataforma con envíos.
+  * Frecuencia: Aprox. 100 envíos/segundo
+  * Duración: 30 segundos
+* Consulta masiva de resúmenes de docentes
+  * Objetivo: Medir el comportamiento del servidor ante la realización de muchas consultas simultáneas.
+  * Frecuencia: Aprox. 50 consultas/segundo
+  * Duración: 1 minuto
+* Intentos masivos de inicio de sesión inválidos
+  * Objetivo: Evaluar el comportamiento de la página ante muchos intentos de inicio de sesión (login) inválidos.
+  * Frecuencia: 100 intentos/segundo
+  * Duración: 30 segundos
+
+Para este hito se realizará la tercera prueba.
 
 ## Re-estimación de la HU
 
@@ -61,5 +75,5 @@ Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termin
 Análisis de calidad mediante Sonarqube | Todos | 2 hrs | 10/11 | 10/11
 Mejoramiento de la HU | Rodrigo y Sergio | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
 Re-estimación de las HU | Todos | 1 hrs | 11/11 | 11/11
-Pruebas de carga APache JMeter | José y Martín | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
+Pruebas de carga Apache JMeter | José y Martín | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
 
