@@ -7,7 +7,7 @@
 
 ![Quality Issues EnsayosResultados.vue](https://github.com/user-attachments/assets/3f2d84a6-f24f-41f5-8c87-49247daa1195)
 
-### Issues escogidos (WIP)
+### Issues escogidos
 
 La primera quality issue que fue determinada para corregir fue dentro de la sección de código de 'views.py', la cual correspondía a: Define a constant instead of duplicating literal 'Permisos insuficientes' 4 times. Esta issue fue seleccionado ya que es un fallo trivial que se duplique el string, por lo que extraer el literal a una constante mejora la mantenibilidad y elimina este smell.
 
@@ -20,7 +20,7 @@ La segunda quality issue fue encontrada en 'EnsayoResultados.vue', la cual corre
 ![ladeensayoresultados vue](https://github.com/user-attachments/assets/ef26b7e3-dae6-4b44-a316-00c33b810b24)
 
 
-## Mejoramiento de la HU (WIP)
+## Mejoramiento de la HU 
 
 Para solucionar la issue hallada en 'views.py', se eliminaron literales repetidos del mensaje de permiso. Ahora 'Permisos insuficientes' está definido una sola vez como constante 'PERMISO_DENEGADO' y todas las respuestas 403 la usan. Esto con el objetivo de reducir duplicación y mejorar la mantenibilidad del código.
 
@@ -90,7 +90,7 @@ A continuación se registra una tabla con todo lo trabajado en este hito con la 
 Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termino
 -- | -- | -- | -- | --
 Análisis de calidad mediante Sonarqube | Todos | 2 hrs | 10/11 | 10/11
-Mejoramiento de la HU | Rodrigo y Sergio | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
+Mejoramiento de la HU | Rodrigo y Sergio | 3.5 hrs | 11/11 | 13/11
 Re-estimación de las HU | Todos | 1 hrs | 11/11 | 11/11
 Pruebas de carga Apache JMeter | José y Martín | 3 hrs (hasta ahora)| 11/11 | Por definir
 
