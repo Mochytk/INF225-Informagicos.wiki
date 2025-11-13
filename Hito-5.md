@@ -11,21 +11,26 @@
 
 La primera quality issue que fue determinada para corregir fue dentro de la sección de código de 'views.py', la cual correspondía a: Define a constant instead of duplicating literal 'Permisos insuficientes' 4 times. Esta issue fue seleccionado ya que es un fallo trivial que se duplique el string, por lo que extraer el literal a una constante mejora la mantenibilidad y elimina este smell.
 
-![alt](url)*me falta poner la imagenaaaaa*
+![ladeviews py](https://github.com/user-attachments/assets/a77db262-e8e6-4a26-9345-943aa3a6a8c4)
+
+
 
 La segunda quality issue fue encontrada en 'EnsayoResultados.vue', la cual correspondía a: prefer old.replaceWith(newCanvas) over parent.replaceChild(newCanvas, old). Se eligió esta ya que es una recomendación de estilo para que el código sea más legible y evite errores.
 
-![alt](url)*me falta poner la imagenaaaaa*
+![ladeensayoresultados vue](https://github.com/user-attachments/assets/ef26b7e3-dae6-4b44-a316-00c33b810b24)
+
 
 ## Mejoramiento de la HU (WIP)
 
 Para solucionar la issue hallada en 'views.py', se eliminaron literales repetidos del mensaje de permiso. Ahora 'Permisos insuficientes' está definido una sola vez como constante 'PERMISO_DENEGADO' y todas las respuestas 403 la usan. Esto con el objetivo de reducir duplicación y mejorar la mantenibilidad del código.
 
-![alt](url)*me falta poner la imagenaaaaa*
+![Sección de código views py re-visionada](https://github.com/user-attachments/assets/409bf0d8-e073-4ce6-87b3-dc941b1bc512)
+
 
 En cuanto a la segunda quality issue, en lugar de usar siempre 'parent.replaceChild(newCanvas, old)' ahora se usa 'old.replaceWith(newCanvas)'. Aquello reduce la posibilidad de errores y soluciona el error detectado en SonarQube, sin cambiar la lógica de dibujo.
 
-![alt](url)*me falta poner la imagenaaaaa*
+![Sección de código EnsayoResultados vue re-visionada](https://github.com/user-attachments/assets/f75ea7d9-3b69-4e5c-afae-cd1c1e4a9226)
+
 
 ## Pruebas de carga con Apache JMeter (WIP)
 
