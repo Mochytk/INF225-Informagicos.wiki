@@ -75,5 +75,5 @@ Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termin
 Análisis de calidad mediante Sonarqube | Todos | 2 hrs | 10/11 | 10/11
 Mejoramiento de la HU | Rodrigo y Sergio | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
 Re-estimación de las HU | Todos | 1 hrs | 11/11 | 11/11
-Pruebas de carga Apache JMeter | José y Martín | Lorem Ipsum hrs | 11/11 | Lorem Ipsum
+Pruebas de carga Apache JMeter | José y Martín | 3 hrs (hasta ahora)| 11/11 | Por definir
 
