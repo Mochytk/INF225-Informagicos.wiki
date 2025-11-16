@@ -35,20 +35,18 @@ En cuanto a la segunda quality issue, en lugar de usar siempre 'parent.replaceCh
 ## Pruebas de carga con Apache JMeter (WIP)
 
 ### Pruebas
+* Bombardeo del Inicio de Sesión
+  * Objetivo: Bombardear la página con inicios de sesión aleatorios.
+  * Frecuencia: 100 intentos/segundo
+  * Duración: 10 segundos
 * Envío masivo de ensayos.
   * Objetivo: Saturar la función de envío de ensayos bombardeando a la plataforma con envíos.
   * Frecuencia: Aprox. 100 envíos/segundo
-  * Duración: 30 segundos
-* Consulta masiva de resúmenes de docentes
+  * Duración: 10 segundos
+* Consulta masiva de historial de ensayos
   * Objetivo: Medir el comportamiento del servidor ante la realización de muchas consultas simultáneas.
-  * Frecuencia: Aprox. 50 consultas/segundo
-  * Duración: 1 minuto
-* Intentos masivos de inicio de sesión inválidos
-  * Objetivo: Evaluar el comportamiento de la página ante muchos intentos de inicio de sesión (login) inválidos.
-  * Frecuencia: 100 intentos/segundo
-  * Duración: 30 segundos
-
-Para este hito se realizará la tercera prueba.
+  * Frecuencia: Aprox. 100 consultas/segundo
+  * Duración: 10 segundos
 
 ## Re-estimación de la HU
 
