@@ -48,6 +48,14 @@ En cuanto a la segunda quality issue, en lugar de usar siempre 'parent.replaceCh
   * Frecuencia: Aprox. 100 consultas/segundo
   * Duración: 10 segundos
 
+### Resultados prueba 2
+* Response Time Graph
+<img width="1096" height="561" alt="image" src="https://github.com/user-attachments/assets/b84ec40f-06cd-4fab-8163-af065948b14d" />
+
+* Summary Report
+<img width="1110" height="116" alt="image" src="https://github.com/user-attachments/assets/6b5cb8b1-a6f8-4ebc-90ef-cdf4f257c2da" />
+
+
 ## Re-estimación de la HU
 
 ### Planning Poker
