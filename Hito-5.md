@@ -48,7 +48,9 @@ En cuanto a la segunda quality issue, en lugar de usar siempre 'parent.replaceCh
   * Frecuencia: Aprox. 100 consultas/segundo
   * Duración: 10 segundos
 
-### Resultados prueba 2
+Para este hito, se ejecutó la prueba 2 (Envío masivo de ensayos).
+
+### Resultados Prueba 2
 * Response Time Graph
 <img width="1096" height="561" alt="image" src="https://github.com/user-attachments/assets/b84ec40f-06cd-4fab-8163-af065948b14d" />
 
@@ -98,5 +100,5 @@ Tarea | Participantes | Tiempo Empleado (en horas) | Fecha Inicio | Fecha Termin
 Análisis de calidad mediante Sonarqube | Todos | 2 hrs | 10/11 | 10/11
 Mejoramiento de la HU | Rodrigo y Sergio | 3.5 hrs | 11/11 | 13/11
 Re-estimación de las HU | Todos | 1 hrs | 11/11 | 11/11
-Pruebas de carga Apache JMeter | José y Martín | 3 hrs (hasta ahora)| 11/11 | Por definir
+Pruebas de carga Apache JMeter | José y Martín | 7 hrs| 11/11 | 17/11
 
